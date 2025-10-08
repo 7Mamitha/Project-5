@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulation-Ball Movement</title>
+</head>
+<body>
+    <div id="ball" style="
+         background-color: rgb(14, 2, 2);
+         border-radius: 50%;
+         position:absolute;
+         z-index:5;
+         height: 50px;
+         width: 50px;
+         top:0px;
+         left:100px;
+        "></div>
+        <script>
+            var velocity=200;
+            var position=0;
+            var ball=document.getElementById("ball");
+           var time=1000;
+            // Move the ball
+            function move(){
+                position=position + velocity;
+                ball.style.left=position + 'px'
+            }
+           setInterval(move,time)
+
+        </script>
+</body>
+</html>
